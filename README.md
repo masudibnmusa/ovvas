@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banners/readme/minimalist-1600x500.png" alt="Ovvas — Small habits. Big changes." width="100%">
+  <img src="assets/banners/readme/minimalist-1600x500.png" alt="Ovvash — Small habits. Big changes." width="100%">
 </p>
 
 <p align="center">A calm, ad-free habit tracker built with Flutter.</p>
@@ -78,7 +78,7 @@ Optional. Without it, everything works and stays on the phone.
 flutter run --dart-define-from-file=supabase.env.json
 ```
 
-In VS Code, pick the **Ovvas (cloud backup)** launch configuration.
+In VS Code, pick the **Ovvash (cloud backup)** launch configuration.
 
 How sync works: every change is saved on the phone first and marked for upload. About two seconds after a change, when the app returns to the foreground, and on **Back up now**, the app uploads marked rows and downloads rows changed elsewhere. If two phones edit the same thing, the later edit wins. Deleted items are kept as "deleted" markers so the deletion reaches every phone.
 
@@ -102,7 +102,7 @@ The widget tests in [test/widget_test.dart](test/widget_test.dart) run the app w
 
 ## How it works
 
-[![How Ovvas works: screens call HabitStore, which saves every change to the local Drift database first, then the sync backend chosen at startup backs it up to Supabase; settings stay on the phone](docs/diagrams/architecture.svg)](docs/diagrams/architecture.html)
+[![How Ovvash works: screens call HabitStore, which saves every change to the local Drift database first, then the sync backend chosen at startup backs it up to Supabase; settings stay on the phone](docs/diagrams/architecture.svg)](docs/diagrams/architecture.html)
 
 1. A screen calls a method on `HabitStore` (for example, a check-in).
 2. The store updates its in-memory state, so the screen redraws at once.
@@ -183,7 +183,7 @@ ovvas/
 
 GitHub Actions runs [.github/workflows/ci.yml](.github/workflows/ci.yml).
 
-[![Ovvas CI/CD: pull requests, pushes to main, v* tags and manual runs run analyze and test; everything except pull requests builds the APK; tags publish a GitHub Release](docs/diagrams/ci-cd.svg)](docs/diagrams/ci-cd.html)
+[![Ovvash CI/CD: pull requests, pushes to main, v* tags and manual runs run analyze and test; everything except pull requests builds the APK; tags publish a GitHub Release](docs/diagrams/ci-cd.svg)](docs/diagrams/ci-cd.html)
 
 | Trigger | What runs |
 | --- | --- |

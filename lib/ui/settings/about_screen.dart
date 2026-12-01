@@ -54,7 +54,7 @@ class _AboutScreenState extends State<AboutScreen> {
                 ListTile(
                   leading: const IconBadge(Icons.eco_rounded, Accent.green),
                   title: Text(l.aboutAppName),
-                  subtitle: const Text('Ovvash'),
+                  subtitle: Text(l.appName),
                 ),
                 ListTile(
                   leading: const IconBadge(Icons.tag_rounded, Accent.violet),

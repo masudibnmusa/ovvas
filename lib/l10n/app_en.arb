@@ -1,6 +1,6 @@
 {
   "@@locale": "en",
-  "appName": "Ovvas",
+  "appName": "Ovvash",
   "tabToday": "Today",
   "tabStats": "Stats",
   "tabWidgets": "Widgets",
@@ -572,7 +572,7 @@
       }
     }
   },
-  "importNotOvvas": "This PDF wasn't exported from Ovvas, so there's nothing to import.",
+  "importNotOvvas": "This PDF wasn't exported from Ovvash, so there's nothing to import.",
   "importFailed": "Couldn't read the file. Try again.",
   "availableWithCloud": "This will work once cloud backup is connected.",
   "defaultReminderTime": "Default reminder time",
@@ -595,13 +595,13 @@
   "archivedHabits": "Archived habits",
   "noArchivedTitle": "Nothing archived",
   "noArchivedBody": "Archived habits keep their history and can come back anytime.",
-  "plusTitle": "Ovvas Plus",
+  "plusTitle": "Ovvash Plus",
   "plusBody": "Unlimited widgets. One-time or yearly. Never ads.",
   "learnMore": "Learn more",
   "privacy": "Privacy",
   "whatWeStore": "What we store",
   "privacyPolicy": "Privacy policy",
-  "whatWeStoreIntro": "Ovvas is built to keep your habits private. Here is everything the app keeps, and where.",
+  "whatWeStoreIntro": "Ovvash is built to keep your habits private. Here is everything the app keeps, and where.",
   "storeOnPhoneTitle": "On your phone",
   "storeOnPhoneBody": "Your habits, check-ins, notes, home screen widgets, subscriptions and settings, including the name you type in, are saved on this phone. The app works fully without an account or internet.",
   "storeCloudTitle": "In the cloud, only if you sign in",
@@ -621,7 +621,7 @@
       }
     }
   },
-  "privacyIntro": "Ovvas is a habit tracker made to work without collecting your data. This policy explains what the app stores, why, and the choices you have.",
+  "privacyIntro": "Ovvash is a habit tracker made to work without collecting your data. This policy explains what the app stores, why, and the choices you have.",
   "policyCollectTitle": "1. Information we collect",
   "policyCollectBody": "• Without an account: nothing leaves your phone. Habits, check-ins, notes, widgets, subscriptions and settings are stored only on your device.\n• Subscriptions (name, purchase date, validity and reminders) always stay on your device, even with an account.\n• With an account: your email address and basic Google profile (name and photo), plus the habits, check-ins, notes and widget layouts you create.\n• We do not collect location, contacts, photos, device identifiers, usage analytics or advertising data.",
   "policyUseTitle": "2. How we use it",
@@ -629,13 +629,13 @@
   "policyStorageTitle": "3. Where it is stored and how it is protected",
   "policyStorageBody": "Data on your phone stays in the app's private storage. Backups are stored with Supabase, our hosting provider. Data travels over encrypted connections (HTTPS), and access rules on the server make sure only your account can read or change your data.",
   "policySharingTitle": "4. Sharing",
-  "policySharingBody": "We never sell, rent or trade your data. We only rely on these services to run the app:\n• Supabase: account sign-in and backup storage.\n• Google: sign-in with your Google account.\n• Google Play or the App Store: payments for Ovvas Plus. We never see your card details.\nWe may disclose data only if the law requires it.",
+  "policySharingBody": "We never sell, rent or trade your data. We only rely on these services to run the app:\n• Supabase: account sign-in and backup storage.\n• Google: sign-in with your Google account.\n• Google Play or the App Store: payments for Ovvash Plus. We never see your card details.\nWe may disclose data only if the law requires it.",
   "policyRetentionTitle": "5. Keeping and deleting your data",
   "policyRetentionBody": "• Data on your phone stays until you delete it or uninstall the app.\n• Backups are kept while your account exists.\n• Signing out stops backups but keeps the data on your phone.\n• Deleting your account removes the account and all backed-up data from our server.",
   "policyChoicesTitle": "6. Your choices",
-  "policyChoicesBody": "You can use Ovvas without an account, export your data as a PDF at any time, delete any habit and its history, sign out, or delete your account from Settings.",
+  "policyChoicesBody": "You can use Ovvash without an account, export your data as a PDF at any time, delete any habit and its history, sign out, or delete your account from Settings.",
   "policyChildrenTitle": "7. Children",
-  "policyChildrenBody": "Ovvas is not directed at children under 13, and we do not knowingly collect personal information from them.",
+  "policyChildrenBody": "Ovvash is not directed at children under 13, and we do not knowingly collect personal information from them.",
   "policyChangesTitle": "8. Changes to this policy",
   "policyChangesBody": "If this policy changes, the new version will appear here with a new date. We will not start collecting new kinds of data without telling you first.",
   "policyContactTitle": "9. Contact",
@@ -653,7 +653,7 @@
   "deleteAccount": "Delete my account and data",
   "deleteAccountTitle": "Delete account and data?",
   "deleteAccountBody": "This permanently removes your habits, check-ins, subscriptions, settings and backup from this phone and the cloud.",
-  "versionLabel": "Ovvas {version}",
+  "versionLabel": "Ovvash {version}",
   "@versionLabel": {
     "placeholders": {
       "version": {

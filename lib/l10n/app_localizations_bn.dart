@@ -10,7 +10,7 @@ class AppLocalizationsBn extends AppLocalizations {
   AppLocalizationsBn([String locale = 'bn']) : super(locale);
 
   @override
-  String get appName => 'হ্যাবিটো';
+  String get appName => 'Ovvash';
 
   @override
   String get tabToday => 'আজ';
@@ -846,7 +846,7 @@ class AppLocalizationsBn extends AppLocalizations {
 
   @override
   String get importNotOvvas =>
-      'এই PDF টি Ovvas থেকে এক্সপোর্ট করা নয়, তাই ইমপোর্ট করার কিছু নেই।';
+      'এই PDF টি Ovvash থেকে এক্সপোর্ট করা নয়, তাই ইমপোর্ট করার কিছু নেই।';
 
   @override
   String get importFailed => 'ফাইলটি পড়া যায়নি। আবার চেষ্টা করুন।';
@@ -916,7 +916,7 @@ class AppLocalizationsBn extends AppLocalizations {
       'আর্কাইভ করা অভ্যাসের ইতিহাস থাকে, যেকোনো সময় ফিরিয়ে আনা যায়।';
 
   @override
-  String get plusTitle => 'হ্যাবিটো Plus';
+  String get plusTitle => 'Ovvash Plus';
 
   @override
   String get plusBody =>
@@ -936,7 +936,7 @@ class AppLocalizationsBn extends AppLocalizations {
 
   @override
   String get whatWeStoreIntro =>
-      'Ovvas আপনার অভ্যাসগুলো গোপন রাখার জন্য তৈরি। অ্যাপটি কী কী রাখে এবং কোথায় রাখে, সব এখানে দেওয়া হলো।';
+      'Ovvash আপনার অভ্যাসগুলো গোপন রাখার জন্য তৈরি। অ্যাপটি কী কী রাখে এবং কোথায় রাখে, সব এখানে দেওয়া হলো।';
 
   @override
   String get storeOnPhoneTitle => 'আপনার ফোনে';
@@ -983,7 +983,7 @@ class AppLocalizationsBn extends AppLocalizations {
 
   @override
   String get privacyIntro =>
-      'Ovvas একটি অভ্যাস ট্র্যাকার, যা আপনার তথ্য সংগ্রহ না করেই চলার জন্য তৈরি। এই নীতিতে বলা আছে অ্যাপটি কী রাখে, কেন রাখে এবং আপনার কী কী বেছে নেওয়ার সুযোগ আছে।';
+      'Ovvash একটি অভ্যাস ট্র্যাকার, যা আপনার তথ্য সংগ্রহ না করেই চলার জন্য তৈরি। এই নীতিতে বলা আছে অ্যাপটি কী রাখে, কেন রাখে এবং আপনার কী কী বেছে নেওয়ার সুযোগ আছে।';
 
   @override
   String get policyCollectTitle => '১. যে তথ্য আমরা সংগ্রহ করি';
@@ -1011,7 +1011,7 @@ class AppLocalizationsBn extends AppLocalizations {
 
   @override
   String get policySharingBody =>
-      'আমরা কখনো আপনার তথ্য বিক্রি, ভাড়া বা বিনিময় করি না। অ্যাপ চালাতে শুধু এই সেবাগুলোর ওপর নির্ভর করি:\n• Supabase: অ্যাকাউন্টে সাইন ইন ও ব্যাকআপ রাখা।\n• Google: Google অ্যাকাউন্ট দিয়ে সাইন ইন।\n• Google Play বা App Store: Ovvas Plus-এর পেমেন্ট। আপনার কার্ডের তথ্য আমরা কখনো দেখি না।\nশুধু আইন বাধ্য করলেই আমরা তথ্য প্রকাশ করতে পারি।';
+      'আমরা কখনো আপনার তথ্য বিক্রি, ভাড়া বা বিনিময় করি না। অ্যাপ চালাতে শুধু এই সেবাগুলোর ওপর নির্ভর করি:\n• Supabase: অ্যাকাউন্টে সাইন ইন ও ব্যাকআপ রাখা।\n• Google: Google অ্যাকাউন্ট দিয়ে সাইন ইন।\n• Google Play বা App Store: Ovvash Plus-এর পেমেন্ট। আপনার কার্ডের তথ্য আমরা কখনো দেখি না।\nশুধু আইন বাধ্য করলেই আমরা তথ্য প্রকাশ করতে পারি।';
 
   @override
   String get policyRetentionTitle => '৫. তথ্য রাখা ও মুছে ফেলা';
@@ -1025,14 +1025,14 @@ class AppLocalizationsBn extends AppLocalizations {
 
   @override
   String get policyChoicesBody =>
-      'অ্যাকাউন্ট ছাড়াই Ovvas ব্যবহার করতে পারেন, যেকোনো সময় আপনার তথ্য PDF হিসেবে এক্সপোর্ট করতে পারেন, যেকোনো অভ্যাস ও তার ইতিহাস মুছতে পারেন, সাইন আউট করতে পারেন, অথবা সেটিংস থেকে অ্যাকাউন্ট মুছে ফেলতে পারেন।';
+      'অ্যাকাউন্ট ছাড়াই Ovvash ব্যবহার করতে পারেন, যেকোনো সময় আপনার তথ্য PDF হিসেবে এক্সপোর্ট করতে পারেন, যেকোনো অভ্যাস ও তার ইতিহাস মুছতে পারেন, সাইন আউট করতে পারেন, অথবা সেটিংস থেকে অ্যাকাউন্ট মুছে ফেলতে পারেন।';
 
   @override
   String get policyChildrenTitle => '৭. শিশু';
 
   @override
   String get policyChildrenBody =>
-      'Ovvas ১৩ বছরের কম বয়সী শিশুদের জন্য নয়, এবং আমরা জেনেশুনে তাদের ব্যক্তিগত তথ্য সংগ্রহ করি না।';
+      'Ovvash ১৩ বছরের কম বয়সী শিশুদের জন্য নয়, এবং আমরা জেনেশুনে তাদের ব্যক্তিগত তথ্য সংগ্রহ করি না।';
 
   @override
   String get policyChangesTitle => '৮. এই নীতির পরিবর্তন';
@@ -1070,7 +1070,7 @@ class AppLocalizationsBn extends AppLocalizations {
 
   @override
   String versionLabel(String version) {
-    return 'হ্যাবিটো $version';
+    return 'Ovvash $version';
   }
 
   @override

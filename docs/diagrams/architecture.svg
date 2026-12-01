@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg viewBox="0 0 960 600" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="ovvas-architecture-title ovvas-architecture-desc" id="architecture-root">
-        <title id="ovvas-architecture-title">How Ovvas works</title>
-        <desc id="ovvas-architecture-desc">Architecture of the Ovvas Flutter app: screens call HabitStore, which saves every change to the local Drift database first and then asks the sync backend chosen at startup to back it up to Supabase; settings stay on the phone.</desc>
+        <title id="ovvas-architecture-title">How Ovvash works</title>
+        <desc id="ovvas-architecture-desc">Architecture of the Ovvash Flutter app: screens call HabitStore, which saves every change to the local Drift database first and then asks the sync backend chosen at startup to back it up to Supabase; settings stay on the phone.</desc>
         <defs>
       <style>@import url('https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&amp;family=Geist:wght@400;500;600&amp;family=Geist+Mono:wght@400;500;600&amp;family=Noto+Serif:ital@0;1&amp;family=Noto+Sans+KR:wght@400;500;600&amp;family=Noto+Serif+KR:wght@400&amp;family=Noto+Sans+TC:wght@400;500;600&amp;family=Noto+Serif+TC:wght@400&amp;display=swap');
       #architecture-root { --color-paper:   #f5f6f2;

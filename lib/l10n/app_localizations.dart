@@ -101,7 +101,7 @@ abstract class AppLocalizations {
   /// No description provided for @appName.
   ///
   /// In en, this message translates to:
-  /// **'Ovvas'**
+  /// **'Ovvash'**
   String get appName;
 
   /// No description provided for @tabToday.
@@ -1583,7 +1583,7 @@ abstract class AppLocalizations {
   /// No description provided for @importNotOvvas.
   ///
   /// In en, this message translates to:
-  /// **'This PDF wasn\'t exported from Ovvas, so there\'s nothing to import.'**
+  /// **'This PDF wasn\'t exported from Ovvash, so there\'s nothing to import.'**
   String get importNotOvvas;
 
   /// No description provided for @importFailed.
@@ -1721,7 +1721,7 @@ abstract class AppLocalizations {
   /// No description provided for @plusTitle.
   ///
   /// In en, this message translates to:
-  /// **'Ovvas Plus'**
+  /// **'Ovvash Plus'**
   String get plusTitle;
 
   /// No description provided for @plusBody.
@@ -1757,7 +1757,7 @@ abstract class AppLocalizations {
   /// No description provided for @whatWeStoreIntro.
   ///
   /// In en, this message translates to:
-  /// **'Ovvas is built to keep your habits private. Here is everything the app keeps, and where.'**
+  /// **'Ovvash is built to keep your habits private. Here is everything the app keeps, and where.'**
   String get whatWeStoreIntro;
 
   /// No description provided for @storeOnPhoneTitle.
@@ -1835,7 +1835,7 @@ abstract class AppLocalizations {
   /// No description provided for @privacyIntro.
   ///
   /// In en, this message translates to:
-  /// **'Ovvas is a habit tracker made to work without collecting your data. This policy explains what the app stores, why, and the choices you have.'**
+  /// **'Ovvash is a habit tracker made to work without collecting your data. This policy explains what the app stores, why, and the choices you have.'**
   String get privacyIntro;
 
   /// No description provided for @policyCollectTitle.
@@ -1883,7 +1883,7 @@ abstract class AppLocalizations {
   /// No description provided for @policySharingBody.
   ///
   /// In en, this message translates to:
-  /// **'We never sell, rent or trade your data. We only rely on these services to run the app:\n• Supabase: account sign-in and backup storage.\n• Google: sign-in with your Google account.\n• Google Play or the App Store: payments for Ovvas Plus. We never see your card details.\nWe may disclose data only if the law requires it.'**
+  /// **'We never sell, rent or trade your data. We only rely on these services to run the app:\n• Supabase: account sign-in and backup storage.\n• Google: sign-in with your Google account.\n• Google Play or the App Store: payments for Ovvash Plus. We never see your card details.\nWe may disclose data only if the law requires it.'**
   String get policySharingBody;
 
   /// No description provided for @policyRetentionTitle.
@@ -1907,7 +1907,7 @@ abstract class AppLocalizations {
   /// No description provided for @policyChoicesBody.
   ///
   /// In en, this message translates to:
-  /// **'You can use Ovvas without an account, export your data as a PDF at any time, delete any habit and its history, sign out, or delete your account from Settings.'**
+  /// **'You can use Ovvash without an account, export your data as a PDF at any time, delete any habit and its history, sign out, or delete your account from Settings.'**
   String get policyChoicesBody;
 
   /// No description provided for @policyChildrenTitle.
@@ -1919,7 +1919,7 @@ abstract class AppLocalizations {
   /// No description provided for @policyChildrenBody.
   ///
   /// In en, this message translates to:
-  /// **'Ovvas is not directed at children under 13, and we do not knowingly collect personal information from them.'**
+  /// **'Ovvash is not directed at children under 13, and we do not knowingly collect personal information from them.'**
   String get policyChildrenBody;
 
   /// No description provided for @policyChangesTitle.
@@ -1985,7 +1985,7 @@ abstract class AppLocalizations {
   /// No description provided for @versionLabel.
   ///
   /// In en, this message translates to:
-  /// **'Ovvas {version}'**
+  /// **'Ovvash {version}'**
   String versionLabel(String version);
 
   /// No description provided for @noAdsPromise.

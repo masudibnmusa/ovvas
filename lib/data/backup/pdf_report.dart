@@ -31,9 +31,9 @@ const _maxNotes = 200;
 /// file can be imported again.
 Future<Uint8List> buildPdfReport(BackupData data, ReportFonts fonts, {required DateTime today}) async {
   final doc = pw.Document(
-    title: 'Ovvas habit report',
+    title: 'Ovvash habit report',
     author: data.userName,
-    creator: 'Ovvas',
+    creator: 'Ovvash',
     theme: pw.ThemeData.withFont(
       base: pw.Font.ttf(fonts.regular),
       bold: pw.Font.ttf(fonts.bold),
@@ -55,7 +55,7 @@ Future<Uint8List> buildPdfReport(BackupData data, ReportFonts fonts, {required D
     footer: (ctx) => pw.Row(
       mainAxisAlignment: pw.MainAxisAlignment.spaceBetween,
       children: [
-        pw.Text('Ovvas · ${dateFmt.format(data.createdAt)}', style: const pw.TextStyle(fontSize: 8, color: _muted)),
+        pw.Text('Ovvash · ${dateFmt.format(data.createdAt)}', style: const pw.TextStyle(fontSize: 8, color: _muted)),
         pw.Text('${ctx.pageNumber} / ${ctx.pagesCount}', style: const pw.TextStyle(fontSize: 8, color: _muted)),
       ],
     ),

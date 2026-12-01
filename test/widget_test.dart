@@ -170,7 +170,7 @@ Future<void> _visitEverything(WidgetTester tester) async {
 void main() {
   // Not the real version, so a hardcoded one fails.
   setUp(() => PackageInfo.setMockInitialValues(
-    appName: 'Ovvas',
+    appName: 'Ovvash',
     packageName: 'com.example.ovvas',
     version: '4.5.6',
     buildNumber: '7',

@@ -76,7 +76,7 @@ void main() {
     expect(store.entry('b', store.today)?.value, 1);
   });
 
-  test('a PDF not made by Ovvas is rejected', () {
+  test('a PDF not made by Ovvash is rejected', () {
     final other = Uint8List.fromList('%PDF-1.4\n1 0 obj\n<<>>\nendobj\n%%EOF\n'.codeUnits);
     expect(BackupData.extractFrom(other), isNull);
   });

@@ -4,7 +4,7 @@ import 'package:flutter/cupertino.dart' show CupertinoPageTransitionsBuilder;
 import '../../ui/common/motion.dart';
 import 'app_colors.dart';
 
-/// Builds Material theme data from Ovvas tokens.
+/// Builds Material theme data from Ovvash tokens.
 /// Type scale: 12, 14, 16, 20, 24, 32. Cards use a 20 radius.
 ThemeData buildTheme(AppColors c) {
   final isDark = c.brightness == Brightness.dark;

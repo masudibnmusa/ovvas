@@ -10,7 +10,7 @@ class AppLocalizationsEn extends AppLocalizations {
   AppLocalizationsEn([String locale = 'en']) : super(locale);
 
   @override
-  String get appName => 'Ovvas';
+  String get appName => 'Ovvash';
 
   @override
   String get tabToday => 'Today';
@@ -859,7 +859,7 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get importNotOvvas =>
-      'This PDF wasn\'t exported from Ovvas, so there\'s nothing to import.';
+      'This PDF wasn\'t exported from Ovvash, so there\'s nothing to import.';
 
   @override
   String get importFailed => 'Couldn\'t read the file. Try again.';
@@ -930,7 +930,7 @@ class AppLocalizationsEn extends AppLocalizations {
       'Archived habits keep their history and can come back anytime.';
 
   @override
-  String get plusTitle => 'Ovvas Plus';
+  String get plusTitle => 'Ovvash Plus';
 
   @override
   String get plusBody => 'Unlimited widgets. One-time or yearly. Never ads.';
@@ -949,7 +949,7 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get whatWeStoreIntro =>
-      'Ovvas is built to keep your habits private. Here is everything the app keeps, and where.';
+      'Ovvash is built to keep your habits private. Here is everything the app keeps, and where.';
 
   @override
   String get storeOnPhoneTitle => 'On your phone';
@@ -996,7 +996,7 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get privacyIntro =>
-      'Ovvas is a habit tracker made to work without collecting your data. This policy explains what the app stores, why, and the choices you have.';
+      'Ovvash is a habit tracker made to work without collecting your data. This policy explains what the app stores, why, and the choices you have.';
 
   @override
   String get policyCollectTitle => '1. Information we collect';
@@ -1025,7 +1025,7 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get policySharingBody =>
-      'We never sell, rent or trade your data. We only rely on these services to run the app:\n• Supabase: account sign-in and backup storage.\n• Google: sign-in with your Google account.\n• Google Play or the App Store: payments for Ovvas Plus. We never see your card details.\nWe may disclose data only if the law requires it.';
+      'We never sell, rent or trade your data. We only rely on these services to run the app:\n• Supabase: account sign-in and backup storage.\n• Google: sign-in with your Google account.\n• Google Play or the App Store: payments for Ovvash Plus. We never see your card details.\nWe may disclose data only if the law requires it.';
 
   @override
   String get policyRetentionTitle => '5. Keeping and deleting your data';
@@ -1039,14 +1039,14 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get policyChoicesBody =>
-      'You can use Ovvas without an account, export your data as a PDF at any time, delete any habit and its history, sign out, or delete your account from Settings.';
+      'You can use Ovvash without an account, export your data as a PDF at any time, delete any habit and its history, sign out, or delete your account from Settings.';
 
   @override
   String get policyChildrenTitle => '7. Children';
 
   @override
   String get policyChildrenBody =>
-      'Ovvas is not directed at children under 13, and we do not knowingly collect personal information from them.';
+      'Ovvash is not directed at children under 13, and we do not knowingly collect personal information from them.';
 
   @override
   String get policyChangesTitle => '8. Changes to this policy';
@@ -1085,7 +1085,7 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String versionLabel(String version) {
-    return 'Ovvas $version';
+    return 'Ovvash $version';
   }
 
   @override
