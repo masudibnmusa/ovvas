@@ -1113,4 +1113,19 @@ class AppLocalizationsBn extends AppLocalizations {
   @override
   String get deleteAccountFailed =>
       'অ্যাকাউন্ট মোছা যায়নি। ইন্টারনেট সংযোগ দেখে আবার চেষ্টা করুন।';
+
+  @override
+  String get about => 'অ্যাপ সম্পর্কে';
+
+  @override
+  String get aboutAppName => 'অ্যাপের নাম';
+
+  @override
+  String get aboutVersion => 'অ্যাপের ভার্সন';
+
+  @override
+  String get aboutDevelopedBy => 'তৈরি করেছে';
+
+  @override
+  String get linkFailed => 'লিংকটি খোলা যায়নি।';
 }

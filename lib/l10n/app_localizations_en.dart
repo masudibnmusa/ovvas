@@ -1131,4 +1131,19 @@ class AppLocalizationsEn extends AppLocalizations {
   @override
   String get deleteAccountFailed =>
       'Couldn\'t delete your account. Check your connection and try again.';
+
+  @override
+  String get about => 'About';
+
+  @override
+  String get aboutAppName => 'App name';
+
+  @override
+  String get aboutVersion => 'App version';
+
+  @override
+  String get aboutDevelopedBy => 'Developed by';
+
+  @override
+  String get linkFailed => 'Couldn\'t open the link.';
 }

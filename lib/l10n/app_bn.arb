@@ -327,5 +327,10 @@
   "greetingAfternoonPlain": "শুভ অপরাহ্ন",
   "greetingEveningPlain": "শুভ সন্ধ্যা",
   "accountDeleted": "আপনার অ্যাকাউন্ট ও ডেটা মুছে ফেলা হয়েছে।",
-  "deleteAccountFailed": "অ্যাকাউন্ট মোছা যায়নি। ইন্টারনেট সংযোগ দেখে আবার চেষ্টা করুন।"
+  "deleteAccountFailed": "অ্যাকাউন্ট মোছা যায়নি। ইন্টারনেট সংযোগ দেখে আবার চেষ্টা করুন।",
+  "about": "অ্যাপ সম্পর্কে",
+  "aboutAppName": "অ্যাপের নাম",
+  "aboutVersion": "অ্যাপের ভার্সন",
+  "aboutDevelopedBy": "তৈরি করেছে",
+  "linkFailed": "লিংকটি খোলা যায়নি।"
 }

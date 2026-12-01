@@ -7,9 +7,25 @@ import 'package:ovvas/data/settings_controller.dart';
 import 'package:ovvas/domain/dates.dart';
 import 'package:ovvas/domain/habit.dart';
 import 'package:ovvas/ui/home_shell.dart';
+import 'package:package_info_plus/package_info_plus.dart';
+import 'package:url_launcher_platform_interface/link.dart';
+import 'package:url_launcher_platform_interface/url_launcher_platform_interface.dart';
 
 // Wednesday, like the mockups.
 final _now = DateTime(2026, 10, 21, 9, 30);
+
+class _FakeLauncher extends UrlLauncherPlatform {
+  final opened = <(String, PreferredLaunchMode)>[];
+
+  @override
+  LinkDelegate? get linkDelegate => null;
+
+  @override
+  Future<bool> launchUrl(String url, LaunchOptions options) async {
+    opened.add((url, options.mode));
+    return true;
+  }
+}
 
 HabitStore _sampleStore() {
   final store = HabitStore(clock: () => _now);
@@ -99,9 +115,27 @@ Future<void> _visitEverything(WidgetTester tester) async {
   Navigator.of(tester.element(find.byType(BottomSheet))).pop();
   await tester.pumpAndSettle();
   expect(find.byType(BottomSheet), findsNothing);
+
+  // About
+  await tester.ensureVisible(find.byIcon(Icons.info_outline_rounded));
+  await tester.pumpAndSettle();
+  await tester.tap(find.byIcon(Icons.info_outline_rounded));
+  await tester.pumpAndSettle();
+  expect(find.text('Ovvash'), findsOneWidget);
+  expect(find.text('4.5.6'), findsOneWidget);
+  await _back(tester);
 }
 
 void main() {
+  // Not the real version, so a hardcoded one fails.
+  setUp(() => PackageInfo.setMockInitialValues(
+    appName: 'Ovvas',
+    packageName: 'com.example.ovvas',
+    version: '4.5.6',
+    buildNumber: '7',
+    buildSignature: '',
+  ));
+
   group('Stats', () {
     test('streak skips skipped days and stops at a miss', () {
       final store = HabitStore(clock: () => _now);
@@ -170,6 +204,25 @@ void main() {
     await tester.tap(find.text('Sign in with Google'));
     await tester.pumpAndSettle();
     expect(find.text('Backed up just now'), findsWidgets);
+  });
+
+  testWidgets('About links to the Udvranto website in the browser', (tester) async {
+    final launcher = _FakeLauncher();
+    final original = UrlLauncherPlatform.instance;
+    UrlLauncherPlatform.instance = launcher;
+    addTearDown(() => UrlLauncherPlatform.instance = original);
+
+    await _pumpApp(tester);
+    await tester.tap(_tab(Icons.settings_outlined));
+    await tester.pumpAndSettle();
+    await tester.ensureVisible(find.text('About'));
+    await tester.pumpAndSettle();
+    await tester.tap(find.text('About'));
+    await tester.pumpAndSettle();
+    expect(find.text('Developed by'), findsOneWidget);
+    await tester.tap(find.text('Udvranto'));
+    await tester.pumpAndSettle();
+    expect(launcher.opened, [('https://www.udvranto.com/', PreferredLaunchMode.externalApplication)]);
   });
 
   testWidgets('empty state offers to add the first habit', (tester) async {

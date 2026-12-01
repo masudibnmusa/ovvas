@@ -673,5 +673,10 @@
   "greetingAfternoonPlain": "Good afternoon",
   "greetingEveningPlain": "Good evening",
   "accountDeleted": "Your account and data were deleted.",
-  "deleteAccountFailed": "Couldn't delete your account. Check your connection and try again."
+  "deleteAccountFailed": "Couldn't delete your account. Check your connection and try again.",
+  "about": "About",
+  "aboutAppName": "App name",
+  "aboutVersion": "App version",
+  "aboutDevelopedBy": "Developed by",
+  "linkFailed": "Couldn't open the link."
 }

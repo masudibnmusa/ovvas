@@ -9,6 +9,7 @@ import '../common/motion.dart';
 import '../common/dialogs.dart';
 import '../common/format.dart';
 import '../today/today_screen.dart' show SyncChip;
+import 'about_screen.dart';
 import 'file_transfer.dart';
 import 'privacy_sheets.dart';
 
@@ -342,6 +343,16 @@ class SettingsScreen extends StatelessWidget {
                   s.reset();
                   if (context.mounted) context.showSnack(l.accountDeleted);
                 },
+              ),
+            ],
+          ),
+          const SizedBox(height: 24),
+          _Group(
+            children: [
+              ListTile(
+                leading: const IconBadge(Icons.info_outline_rounded, Accent.sky),
+                title: Text(l.about),
+                onTap: () => Navigator.of(context).push(MaterialPageRoute(builder: (_) => const AboutScreen())),
               ),
             ],
           ),
