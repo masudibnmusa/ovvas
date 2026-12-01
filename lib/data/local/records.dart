@@ -4,6 +4,7 @@ import 'dart:math' as math;
 import 'package:drift/drift.dart';
 
 import '../../domain/habit.dart';
+import '../../domain/subscription.dart';
 import '../../domain/widget_config.dart';
 import 'database.dart';
 
@@ -223,3 +224,31 @@ WidgetRow widgetRowFromCloud(Map<String, dynamic> m) => WidgetRow(
       deleted: m['deleted'] as bool,
       dirty: false,
     );
+
+// ---- Subscriptions ----
+
+SubscriptionsCompanion subscriptionToRow(Subscription s) => SubscriptionsCompanion.insert(
+      id: s.id,
+      name: s.name,
+      purchaseDate: dayKey(s.purchaseDate),
+      years: s.years,
+      months: s.months,
+      days: s.days,
+      reminders: s.reminders.map((r) => r.name).join(','),
+    );
+
+Subscription subscriptionFromRow(SubscriptionRow r) {
+  final reminders = r.reminders.split(',');
+  return Subscription(
+    id: r.id,
+    name: r.name,
+    purchaseDate: parseDay(r.purchaseDate),
+    years: r.years,
+    months: r.months,
+    days: r.days,
+    reminders: {
+      for (final x in SubscriptionReminder.values)
+        if (reminders.contains(x.name)) x,
+    },
+  );
+}

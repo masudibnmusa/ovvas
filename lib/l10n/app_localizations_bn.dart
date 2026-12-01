@@ -943,14 +943,14 @@ class AppLocalizationsBn extends AppLocalizations {
 
   @override
   String get storeOnPhoneBody =>
-      'আপনার অভ্যাস, চেক-ইন, নোট, হোম স্ক্রিন উইজেট ও সেটিংস, আপনার লেখা নামসহ, এই ফোনেই সেভ থাকে। অ্যাকাউন্ট বা ইন্টারনেট ছাড়াই অ্যাপটি পুরোপুরি চলে।';
+      'আপনার অভ্যাস, চেক-ইন, নোট, হোম স্ক্রিন উইজেট, সাবস্ক্রিপশন ও সেটিংস, আপনার লেখা নামসহ, এই ফোনেই সেভ থাকে। অ্যাকাউন্ট বা ইন্টারনেট ছাড়াই অ্যাপটি পুরোপুরি চলে।';
 
   @override
   String get storeCloudTitle => 'ক্লাউডে, শুধু সাইন ইন করলে';
 
   @override
   String get storeCloudBody =>
-      'সাইন ইন করলে আপনার অভ্যাস, চেক-ইন, নোট ও উইজেটের লেআউট আমাদের সার্ভারে ব্যাকআপ হয়, যাতে অন্য ফোনে ফিরিয়ে আনতে পারেন। আপনার সেটিংস ও নাম এই ফোনেই থাকে।';
+      'সাইন ইন করলে আপনার অভ্যাস, চেক-ইন, নোট ও উইজেটের লেআউট আমাদের সার্ভারে ব্যাকআপ হয়, যাতে অন্য ফোনে ফিরিয়ে আনতে পারেন। আপনার সাবস্ক্রিপশন, সেটিংস ও নাম এই ফোনেই থাকে।';
 
   @override
   String get storeAccountTitle => 'আপনার অ্যাকাউন্ট';
@@ -990,7 +990,7 @@ class AppLocalizationsBn extends AppLocalizations {
 
   @override
   String get policyCollectBody =>
-      '• অ্যাকাউন্ট ছাড়া: কিছুই আপনার ফোনের বাইরে যায় না। অভ্যাস, চেক-ইন, নোট, উইজেট ও সেটিংস শুধু আপনার ডিভাইসে থাকে।\n• অ্যাকাউন্টসহ: আপনার ইমেইল ঠিকানা ও সাধারণ Google প্রোফাইল (নাম ও ছবি), এবং আপনার তৈরি অভ্যাস, চেক-ইন, নোট ও উইজেটের লেআউট।\n• আমরা লোকেশন, কন্টাক্ট, ছবি, ডিভাইস আইডি, ব্যবহারের অ্যানালিটিক্স বা বিজ্ঞাপনের তথ্য সংগ্রহ করি না।';
+      '• অ্যাকাউন্ট ছাড়া: কিছুই আপনার ফোনের বাইরে যায় না। অভ্যাস, চেক-ইন, নোট, উইজেট, সাবস্ক্রিপশন ও সেটিংস শুধু আপনার ডিভাইসে থাকে।\n• সাবস্ক্রিপশন (নাম, কেনার তারিখ, মেয়াদ ও রিমাইন্ডার) সবসময় আপনার ডিভাইসেই থাকে, অ্যাকাউন্ট থাকলেও।\n• অ্যাকাউন্টসহ: আপনার ইমেইল ঠিকানা ও সাধারণ Google প্রোফাইল (নাম ও ছবি), এবং আপনার তৈরি অভ্যাস, চেক-ইন, নোট ও উইজেটের লেআউট।\n• আমরা লোকেশন, কন্টাক্ট, ছবি, ডিভাইস আইডি, ব্যবহারের অ্যানালিটিক্স বা বিজ্ঞাপনের তথ্য সংগ্রহ করি না।';
 
   @override
   String get policyUseTitle => '২. তথ্য কীভাবে ব্যবহার করি';
@@ -1066,7 +1066,7 @@ class AppLocalizationsBn extends AppLocalizations {
 
   @override
   String get deleteAccountBody =>
-      'এতে আপনার অভ্যাস, চেক-ইন, সেটিংস ও ব্যাকআপ এই ফোন ও ক্লাউড থেকে স্থায়ীভাবে মুছে যাবে।';
+      'এতে আপনার অভ্যাস, চেক-ইন, সাবস্ক্রিপশন, সেটিংস ও ব্যাকআপ এই ফোন ও ক্লাউড থেকে স্থায়ীভাবে মুছে যাবে।';
 
   @override
   String versionLabel(String version) {
@@ -1128,4 +1128,167 @@ class AppLocalizationsBn extends AppLocalizations {
 
   @override
   String get linkFailed => 'লিংকটি খোলা যায়নি।';
+
+  @override
+  String get tabSubscriptions => 'মেয়াদ';
+
+  @override
+  String get subscriptionReminder => 'সাবস্ক্রিপশন রিমাইন্ডার';
+
+  @override
+  String get subscriptionsSubtitle =>
+      'কোন সাবস্ক্রিপশনের মেয়াদ কবে শেষ, জেনে রাখুন।';
+
+  @override
+  String get addSubscription => 'সাবস্ক্রিপশন যোগ করুন';
+
+  @override
+  String get editSubscription => 'সাবস্ক্রিপশন সম্পাদনা';
+
+  @override
+  String get saveSubscription => 'সাবস্ক্রিপশন সংরক্ষণ';
+
+  @override
+  String get deleteSubscription => 'সাবস্ক্রিপশন মুছুন';
+
+  @override
+  String deleteSubscriptionTitle(String name) {
+    return '$name মুছবেন?';
+  }
+
+  @override
+  String get deleteSubscriptionBody =>
+      'সাবস্ক্রিপশনটি মুছে যাবে এবং এর রিমাইন্ডারগুলো বাতিল হবে।';
+
+  @override
+  String subscriptionAdded(String name) {
+    return '$name যোগ হয়েছে';
+  }
+
+  @override
+  String get noSubscriptionsTitle => 'এখনও কোনো সাবস্ক্রিপশন নেই';
+
+  @override
+  String get noSubscriptionsBody =>
+      'মেয়াদ শেষের তারিখ দেখতে ও রিমাইন্ডার পেতে একটি যোগ করুন।';
+
+  @override
+  String get subscriptionName => 'সাবস্ক্রিপশনের নাম';
+
+  @override
+  String get subscriptionNameHint => 'যেমন ChatGPT Plus';
+
+  @override
+  String get subscriptionNameRequired => 'সাবস্ক্রিপশনের নাম লিখুন';
+
+  @override
+  String get purchaseDate => 'কেনার তারিখ';
+
+  @override
+  String get validity => 'মেয়াদ';
+
+  @override
+  String get validityRequired => 'অন্তত একটি বছর, মাস বা দিন লিখুন';
+
+  @override
+  String get yearsLabel => 'বছর';
+
+  @override
+  String get monthsLabel => 'মাস';
+
+  @override
+  String get daysLabel => 'দিন';
+
+  @override
+  String validityYears(int count) {
+    return '$count বছর';
+  }
+
+  @override
+  String validityMonths(int count) {
+    return '$count মাস';
+  }
+
+  @override
+  String validityDays(int count) {
+    return '$count দিন';
+  }
+
+  @override
+  String get expiryDate => 'মেয়াদ শেষের তারিখ';
+
+  @override
+  String get expiryHint =>
+      'এই দিনের শেষ পর্যন্ত মেয়াদ থাকবে। রিমাইন্ডারের সময় সেখান থেকে হিসাব করা হয়।';
+
+  @override
+  String get remainingTime => 'বাকি সময়';
+
+  @override
+  String daysLeft(int count) {
+    return '$count দিন বাকি';
+  }
+
+  @override
+  String hoursLeft(int count) {
+    return '$count ঘণ্টা বাকি';
+  }
+
+  @override
+  String get underHourLeft => '১ ঘণ্টারও কম বাকি';
+
+  @override
+  String get statusActive => 'সক্রিয়';
+
+  @override
+  String get statusExpired => 'মেয়াদ শেষ';
+
+  @override
+  String get remindSevenDays => 'মেয়াদ শেষের ৭ দিন আগে';
+
+  @override
+  String get remindThreeDays => 'মেয়াদ শেষের ৩ দিন আগে';
+
+  @override
+  String get remindOneDay => 'মেয়াদ শেষের ১ দিন আগে';
+
+  @override
+  String get remindOneHour => 'মেয়াদ শেষের ১ ঘণ্টা আগে';
+
+  @override
+  String get remindAtExpiry => 'মেয়াদ শেষ হওয়ার সময়';
+
+  @override
+  String get notificationsOffTitle => 'নোটিফিকেশন বন্ধ আছে';
+
+  @override
+  String get notificationsOffBody =>
+      'সাবস্ক্রিপশনের রিমাইন্ডার পেতে চালু করুন। চালু না করলেও এখানে সাবস্ক্রিপশন দেখতে পারবেন।';
+
+  @override
+  String get turnOnNotifications => 'চালু করুন';
+
+  @override
+  String get openSettings => 'সেটিংস খুলুন';
+
+  @override
+  String subscriptionExpiresInDays(int count) {
+    return '$count দিন পর মেয়াদ শেষ হবে';
+  }
+
+  @override
+  String get subscriptionExpiresInHour => '১ ঘণ্টা পর মেয়াদ শেষ হবে';
+
+  @override
+  String get subscriptionHasExpired => 'এই সাবস্ক্রিপশনের মেয়াদ শেষ হয়েছে';
+
+  @override
+  String get exactTimingTitle => 'রিমাইন্ডার দেরিতে আসতে পারে';
+
+  @override
+  String get exactTimingBody =>
+      'অ্যান্ড্রয়েড এক ঘণ্টা পর্যন্ত দেরি করতে পারে। ঠিক সময়ে পেতে অ্যালার্ম ও রিমাইন্ডারের অনুমতি দিন।';
+
+  @override
+  String get allow => 'অনুমতি দিন';
 }

@@ -9,10 +9,11 @@ import 'common/motion.dart';
 import 'routes.dart';
 import 'settings/settings_screen.dart';
 import 'stats/stats_screen.dart';
+import 'subscriptions/subscriptions_screen.dart';
 import 'today/today_screen.dart';
 import 'widgets/widgets_screen.dart';
 
-/// Floating bottom bar with four labeled tabs. Add habit lives on Today only.
+/// Floating bottom bar with five labeled tabs. Add habit lives on Today only.
 class HomeShell extends StatefulWidget {
   const HomeShell({super.key});
 
@@ -80,7 +81,13 @@ class _HomeShellState extends State<HomeShell> with SingleTickerProviderStateMix
           child: IndexedStack(
             index: _index,
             children: [
-              for (final (i, tab) in const [TodayScreen(), StatsScreen(), WidgetsScreen(), SettingsScreen()].indexed)
+              for (final (i, tab) in const [
+                TodayScreen(),
+                StatsScreen(),
+                WidgetsScreen(),
+                SubscriptionsScreen(),
+                SettingsScreen(),
+              ].indexed)
                 _visited.contains(i) ? RevealScope(child: tab) : const SizedBox.shrink(),
             ],
           ),
@@ -110,6 +117,7 @@ class _HomeShellState extends State<HomeShell> with SingleTickerProviderStateMix
           (Icons.check_circle_outline_rounded, Icons.check_circle_rounded, l.tabToday),
           (Icons.insights_outlined, Icons.insights_rounded, l.tabStats),
           (Icons.widgets_outlined, Icons.widgets_rounded, l.tabWidgets),
+          (Icons.event_repeat_outlined, Icons.event_repeat_rounded, l.tabSubscriptions),
           (Icons.settings_outlined, Icons.settings_rounded, l.tabSettings),
         ],
       ),
@@ -127,8 +135,8 @@ class OvvasNavBar extends StatelessWidget {
   final List<(IconData, IconData, String)> items;
 
   /// Each tab has its own color: Today sky, Stats violet, Widgets coral,
-  /// Settings amber.
-  static const accents = [Accent.sky, Accent.violet, Accent.coral, Accent.amber];
+  /// Subscriptions green, Settings amber.
+  static const accents = [Accent.sky, Accent.violet, Accent.coral, Accent.green, Accent.amber];
 
   @override
   Widget build(BuildContext context) {

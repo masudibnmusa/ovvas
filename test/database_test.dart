@@ -7,6 +7,7 @@ import 'package:ovvas/data/sample_data.dart';
 import 'package:ovvas/data/settings_controller.dart';
 import 'package:ovvas/domain/dates.dart';
 import 'package:ovvas/domain/habit.dart';
+import 'package:ovvas/domain/subscription.dart';
 import 'package:ovvas/domain/widget_config.dart';
 
 final _now = DateTime(2026, 10, 21, 9, 30);
@@ -82,6 +83,52 @@ void main() {
     final deleted = await (db.select(db.habits)..where((t) => t.id.equals(walk.id))).getSingle();
     expect(deleted.deleted, isTrue);
     expect(deleted.dirty, isTrue);
+  });
+
+  final subscription = Subscription(
+    id: 's',
+    name: 'ChatGPT Plus',
+    purchaseDate: DateTime(2026, 11, 26),
+    years: 1,
+    months: 2,
+    days: 15,
+    reminders: const {SubscriptionReminder.sevenDays, SubscriptionReminder.atExpiry},
+  );
+
+  test('subscriptions survive a restart and an account switch, until deleted', () async {
+    final a = HabitStore(clock: () => _now, db: db)..saveSubscription(subscription);
+    await a.flush();
+    // They are never uploaded, so removing backed-up data must not touch them.
+    await db.wipeAll(settings: false);
+
+    final b = await reopen();
+    final s = b.subscriptions.single;
+    expect(s.name, 'ChatGPT Plus');
+    expect(s.purchaseDate, DateTime(2026, 11, 26));
+    expect((s.years, s.months, s.days), (1, 2, 15));
+    expect(s.reminders, {SubscriptionReminder.sevenDays, SubscriptionReminder.atExpiry});
+
+    b.deleteSubscription('s');
+    await b.flush();
+    expect((await reopen()).subscriptions, isEmpty);
+
+    b.saveSubscription(subscription);
+    await b.deleteAllData();
+    expect((await reopen()).subscriptions, isEmpty);
+  });
+
+  test('updating from the version without subscriptions keeps existing data', () async {
+    final old = AppDatabase(NativeDatabase.memory(setup: (raw) {
+      raw
+        ..execute('CREATE TABLE key_values ("key" TEXT NOT NULL PRIMARY KEY, value TEXT NOT NULL)')
+        ..execute("INSERT INTO key_values VALUES ('settings', 'kept')")
+        ..execute('PRAGMA user_version = 1');
+    }));
+    addTearDown(old.close);
+    expect(await old.readValue('settings'), 'kept');
+    final store = HabitStore(db: old)..saveSubscription(subscription);
+    await store.flush();
+    expect((await old.select(old.subscriptions).get()).single.name, 'ChatGPT Plus');
   });
 
   test('settings survive a restart', () async {

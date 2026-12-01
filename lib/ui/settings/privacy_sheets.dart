@@ -8,7 +8,7 @@ import '../../app/app_scope.dart';
 const kSupportEmail = '';
 
 /// When the privacy policy text last changed.
-final kPrivacyUpdated = DateTime(2026, 11, 8);
+final kPrivacyUpdated = DateTime(2026, 12, 1);
 
 typedef _Section = ({IconData? icon, String title, String body});
 

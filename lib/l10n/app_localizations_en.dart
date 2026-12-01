@@ -956,14 +956,14 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get storeOnPhoneBody =>
-      'Your habits, check-ins, notes, home screen widgets and settings, including the name you type in, are saved on this phone. The app works fully without an account or internet.';
+      'Your habits, check-ins, notes, home screen widgets, subscriptions and settings, including the name you type in, are saved on this phone. The app works fully without an account or internet.';
 
   @override
   String get storeCloudTitle => 'In the cloud, only if you sign in';
 
   @override
   String get storeCloudBody =>
-      'When you sign in, your habits, check-ins, notes and widget layouts are backed up to our server so you can restore them on another phone. Your settings and your name stay on this phone.';
+      'When you sign in, your habits, check-ins, notes and widget layouts are backed up to our server so you can restore them on another phone. Your subscriptions, settings and name stay on this phone.';
 
   @override
   String get storeAccountTitle => 'Your account';
@@ -1003,7 +1003,7 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get policyCollectBody =>
-      '• Without an account: nothing leaves your phone. Habits, check-ins, notes, widgets and settings are stored only on your device.\n• With an account: your email address and basic Google profile (name and photo), plus the habits, check-ins, notes and widget layouts you create.\n• We do not collect location, contacts, photos, device identifiers, usage analytics or advertising data.';
+      '• Without an account: nothing leaves your phone. Habits, check-ins, notes, widgets, subscriptions and settings are stored only on your device.\n• Subscriptions (name, purchase date, validity and reminders) always stay on your device, even with an account.\n• With an account: your email address and basic Google profile (name and photo), plus the habits, check-ins, notes and widget layouts you create.\n• We do not collect location, contacts, photos, device identifiers, usage analytics or advertising data.';
 
   @override
   String get policyUseTitle => '2. How we use it';
@@ -1081,7 +1081,7 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get deleteAccountBody =>
-      'This permanently removes your habits, check-ins, settings and backup from this phone and the cloud.';
+      'This permanently removes your habits, check-ins, subscriptions, settings and backup from this phone and the cloud.';
 
   @override
   String versionLabel(String version) {
@@ -1146,4 +1146,202 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get linkFailed => 'Couldn\'t open the link.';
+
+  @override
+  String get tabSubscriptions => 'Subs';
+
+  @override
+  String get subscriptionReminder => 'Subscription Reminder';
+
+  @override
+  String get subscriptionsSubtitle => 'Know when each subscription runs out.';
+
+  @override
+  String get addSubscription => 'Add subscription';
+
+  @override
+  String get editSubscription => 'Edit subscription';
+
+  @override
+  String get saveSubscription => 'Save subscription';
+
+  @override
+  String get deleteSubscription => 'Delete subscription';
+
+  @override
+  String deleteSubscriptionTitle(String name) {
+    return 'Delete $name?';
+  }
+
+  @override
+  String get deleteSubscriptionBody =>
+      'This removes the subscription and cancels its reminders.';
+
+  @override
+  String subscriptionAdded(String name) {
+    return '$name added';
+  }
+
+  @override
+  String get noSubscriptionsTitle => 'No subscriptions yet';
+
+  @override
+  String get noSubscriptionsBody =>
+      'Add one to see its expiry date and get reminders.';
+
+  @override
+  String get subscriptionName => 'Subscription name';
+
+  @override
+  String get subscriptionNameHint => 'e.g. ChatGPT Plus';
+
+  @override
+  String get subscriptionNameRequired => 'Enter the subscription name';
+
+  @override
+  String get purchaseDate => 'Purchase date';
+
+  @override
+  String get validity => 'Validity';
+
+  @override
+  String get validityRequired => 'Enter at least one year, month or day';
+
+  @override
+  String get yearsLabel => 'Years';
+
+  @override
+  String get monthsLabel => 'Months';
+
+  @override
+  String get daysLabel => 'Days';
+
+  @override
+  String validityYears(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count years',
+      one: '1 year',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String validityMonths(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count months',
+      one: '1 month',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String validityDays(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count days',
+      one: '1 day',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get expiryDate => 'Expiry date';
+
+  @override
+  String get expiryHint =>
+      'Valid until the end of this day. Reminders count back from then.';
+
+  @override
+  String get remainingTime => 'Remaining time';
+
+  @override
+  String daysLeft(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count Days Left',
+      one: '1 Day Left',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String hoursLeft(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count Hours Left',
+      one: '1 Hour Left',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get underHourLeft => 'Less than 1 Hour Left';
+
+  @override
+  String get statusActive => 'Active';
+
+  @override
+  String get statusExpired => 'Expired';
+
+  @override
+  String get remindSevenDays => '7 days before expiration';
+
+  @override
+  String get remindThreeDays => '3 days before expiration';
+
+  @override
+  String get remindOneDay => '1 day before expiration';
+
+  @override
+  String get remindOneHour => '1 hour before expiration';
+
+  @override
+  String get remindAtExpiry => 'At the time of expiration';
+
+  @override
+  String get notificationsOffTitle => 'Notifications are off';
+
+  @override
+  String get notificationsOffBody =>
+      'Turn them on to get your subscription reminders. You can still check your subscriptions here.';
+
+  @override
+  String get turnOnNotifications => 'Turn on';
+
+  @override
+  String get openSettings => 'Open settings';
+
+  @override
+  String subscriptionExpiresInDays(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: 'Expires in $count days',
+      one: 'Expires in 1 day',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get subscriptionExpiresInHour => 'Expires in 1 hour';
+
+  @override
+  String get subscriptionHasExpired => 'This subscription has expired';
+
+  @override
+  String get exactTimingTitle => 'Reminders may be late';
+
+  @override
+  String get exactTimingBody =>
+      'Android can delay them by up to an hour. Allow alarms and reminders to get them on time.';
+
+  @override
+  String get allow => 'Allow';
 }

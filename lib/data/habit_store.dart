@@ -6,10 +6,12 @@ import 'package:flutter/foundation.dart';
 import '../domain/dates.dart';
 import '../domain/habit.dart';
 import '../domain/stats.dart';
+import '../domain/subscription.dart';
 import '../domain/widget_config.dart';
 import 'backup/backup_data.dart';
 import 'local/database.dart';
 import 'local/records.dart';
+import 'notifications/reminder_notifications.dart';
 import 'sync/cloud_sync.dart';
 
 /// App data. The UI talks only to this class.
@@ -19,20 +21,24 @@ import 'sync/cloud_sync.dart';
 /// background) and handed to [cloud] for backup. Without a database the store
 /// works in memory only, which tests use.
 class HabitStore extends ChangeNotifier {
-  HabitStore({DateTime Function()? clock, this._db, CloudSync? cloud})
+  HabitStore({DateTime Function()? clock, this._db, CloudSync? cloud, ReminderNotifications? notifications})
       : _clock = clock ?? DateTime.now,
-        cloud = cloud ?? FakeCloudSync(clock: clock) {
+        cloud = cloud ?? FakeCloudSync(clock: clock),
+        notifications = notifications ?? ReminderNotifications() {
     this.cloud
       ..addListener(notifyListeners)
       ..onRemoteChange = reload;
+    this.notifications.addListener(notifyListeners);
   }
 
   final DateTime Function() _clock;
   final AppDatabase? _db;
   final CloudSync cloud;
+  final ReminderNotifications notifications;
   final List<Habit> _habits = [];
   final Map<String, Map<DateTime, DayEntry>> _entries = {};
   final List<WidgetConfig> _widgets = [];
+  final List<Subscription> _subscriptions = [];
 
   /// Database writes run one after another in this chain.
   Future<void> _writes = Future.value();
@@ -207,6 +213,33 @@ class HabitStore extends ChangeNotifier {
     _changed();
   }
 
+  // ---- Subscriptions ----
+  //
+  // Kept on this phone only, so changes do not go through [_changed], which
+  // requests a cloud sync.
+
+  List<Subscription> get subscriptions => List.unmodifiable(_subscriptions);
+
+  /// Adds [s], or replaces the one with the same id.
+  void saveSubscription(Subscription s) {
+    final i = _subscriptions.indexWhere((x) => x.id == s.id);
+    if (i < 0) {
+      _subscriptions.add(s);
+    } else {
+      _subscriptions[i] = s;
+    }
+    _persist((db) => db.into(db.subscriptions).insertOnConflictUpdate(subscriptionToRow(s)));
+    _version++;
+    notifyListeners();
+  }
+
+  void deleteSubscription(String id) {
+    _subscriptions.removeWhere((s) => s.id == id);
+    _persist((db) => (db.delete(db.subscriptions)..where((t) => t.id.equals(id))).go());
+    _version++;
+    notifyListeners();
+  }
+
   // ---- Account and backup ----
 
   bool get signedIn => cloud.signedIn;
@@ -224,7 +257,7 @@ class HabitStore extends ChangeNotifier {
   }
 
   /// Deletes the cloud account (when signed in) and every habit, check-in,
-  /// widget and setting on this phone. Throws, keeping local data, if the
+  /// widget, subscription and setting on this phone. Throws, keeping local data, if the
   /// cloud account could not be deleted.
   Future<void> deleteAllData() async {
     await cloud.deleteAccount();
@@ -233,6 +266,7 @@ class HabitStore extends ChangeNotifier {
     _habits.clear();
     _entries.clear();
     _widgets.clear();
+    _subscriptions.clear();
     _version++;
     notifyListeners();
   }
@@ -290,6 +324,7 @@ class HabitStore extends ChangeNotifier {
             ..where((t) => t.deleted.not())
             ..orderBy([(t) => OrderingTerm(expression: t.position)]))
           .get();
+      final subscriptionRows = await db.select(db.subscriptions).get();
       // The user changed something while we were reading; read again.
       if (version != _version) continue;
 
@@ -305,6 +340,9 @@ class HabitStore extends ChangeNotifier {
       _widgets
         ..clear()
         ..addAll(widgetRows.map(widgetFromRow));
+      _subscriptions
+        ..clear()
+        ..addAll(subscriptionRows.map(subscriptionFromRow));
       // Never stamp an edit older than one already seen, even from another
       // phone with a clock ahead of ours, so a later edit always wins.
       for (final rows in [habitRows.map((r) => r.updatedAt), entryRows.map((r) => r.updatedAt), widgetRows.map((r) => r.updatedAt)]) {
@@ -344,6 +382,7 @@ class HabitStore extends ChangeNotifier {
   @override
   void dispose() {
     cloud.removeListener(notifyListeners);
+    notifications.removeListener(notifyListeners);
     super.dispose();
   }
 }
