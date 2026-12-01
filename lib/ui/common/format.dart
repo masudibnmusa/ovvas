@@ -11,6 +11,9 @@ String formatLongDate(BuildContext context, DateTime d) => DateFormat.MMMMEEEEd(
 /// "October 2026"
 String formatMonthYear(BuildContext context, DateTime d) => DateFormat.yMMMM(_loc(context)).format(d);
 
+/// "October 21, 2026"
+String formatFullDate(BuildContext context, DateTime d) => DateFormat.yMMMMd(_loc(context)).format(d);
+
 /// "Oct 21"
 String formatShortDate(BuildContext context, DateTime d) => DateFormat.MMMd(_loc(context)).format(d);
 

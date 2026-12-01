@@ -141,8 +141,8 @@ class SupabaseCloudSync extends CloudSync {
   }
 
   static String _desktopReplyPage({required bool ok}) => '<!doctype html><meta charset="utf-8">'
-      '<title>Ovvas</title><body style="font-family:sans-serif;text-align:center;padding-top:80px">'
-      '<h2>${ok ? 'You are signed in to Ovvas' : 'Sign-in did not finish'}</h2>'
+      '<title>Ovvash</title><body style="font-family:sans-serif;text-align:center;padding-top:80px">'
+      '<h2>${ok ? 'You are signed in to Ovvash' : 'Sign-in did not finish'}</h2>'
       '<p>${ok ? 'You can close this tab and go back to the app.' : 'Close this tab and try again from the app.'}</p>';
 
   @override

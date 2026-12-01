@@ -10,7 +10,7 @@ class AppLocalizationsEn extends AppLocalizations {
   AppLocalizationsEn([String locale = 'en']) : super(locale);
 
   @override
-  String get appName => 'Ovvas';
+  String get appName => 'Ovvash';
 
   @override
   String get tabToday => 'Today';
@@ -859,7 +859,7 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get importNotOvvas =>
-      'This PDF wasn\'t exported from Ovvas, so there\'s nothing to import.';
+      'This PDF wasn\'t exported from Ovvash, so there\'s nothing to import.';
 
   @override
   String get importFailed => 'Couldn\'t read the file. Try again.';
@@ -930,7 +930,7 @@ class AppLocalizationsEn extends AppLocalizations {
       'Archived habits keep their history and can come back anytime.';
 
   @override
-  String get plusTitle => 'Ovvas Plus';
+  String get plusTitle => 'Ovvash Plus';
 
   @override
   String get plusBody => 'Unlimited widgets. One-time or yearly. Never ads.';
@@ -949,21 +949,21 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get whatWeStoreIntro =>
-      'Ovvas is built to keep your habits private. Here is everything the app keeps, and where.';
+      'Ovvash is built to keep your habits private. Here is everything the app keeps, and where.';
 
   @override
   String get storeOnPhoneTitle => 'On your phone';
 
   @override
   String get storeOnPhoneBody =>
-      'Your habits, check-ins, notes, home screen widgets and settings, including the name you type in, are saved on this phone. The app works fully without an account or internet.';
+      'Your habits, check-ins, notes, home screen widgets, subscriptions and settings, including the name you type in, are saved on this phone. The app works fully without an account or internet.';
 
   @override
   String get storeCloudTitle => 'In the cloud, only if you sign in';
 
   @override
   String get storeCloudBody =>
-      'When you sign in, your habits, check-ins, notes and widget layouts are backed up to our server so you can restore them on another phone. Your settings and your name stay on this phone.';
+      'When you sign in, your habits, check-ins, notes and widget layouts are backed up to our server so you can restore them on another phone. Your subscriptions, settings and name stay on this phone.';
 
   @override
   String get storeAccountTitle => 'Your account';
@@ -996,14 +996,14 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get privacyIntro =>
-      'Ovvas is a habit tracker made to work without collecting your data. This policy explains what the app stores, why, and the choices you have.';
+      'Ovvash is a habit tracker made to work without collecting your data. This policy explains what the app stores, why, and the choices you have.';
 
   @override
   String get policyCollectTitle => '1. Information we collect';
 
   @override
   String get policyCollectBody =>
-      '• Without an account: nothing leaves your phone. Habits, check-ins, notes, widgets and settings are stored only on your device.\n• With an account: your email address and basic Google profile (name and photo), plus the habits, check-ins, notes and widget layouts you create.\n• We do not collect location, contacts, photos, device identifiers, usage analytics or advertising data.';
+      '• Without an account: nothing leaves your phone. Habits, check-ins, notes, widgets, subscriptions and settings are stored only on your device.\n• Subscriptions (name, purchase date, validity and reminders) always stay on your device, even with an account.\n• With an account: your email address and basic Google profile (name and photo), plus the habits, check-ins, notes and widget layouts you create.\n• We do not collect location, contacts, photos, device identifiers, usage analytics or advertising data.';
 
   @override
   String get policyUseTitle => '2. How we use it';
@@ -1025,7 +1025,7 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get policySharingBody =>
-      'We never sell, rent or trade your data. We only rely on these services to run the app:\n• Supabase: account sign-in and backup storage.\n• Google: sign-in with your Google account.\n• Google Play or the App Store: payments for Ovvas Plus. We never see your card details.\nWe may disclose data only if the law requires it.';
+      'We never sell, rent or trade your data. We only rely on these services to run the app:\n• Supabase: account sign-in and backup storage.\n• Google: sign-in with your Google account.\n• Google Play or the App Store: payments for Ovvash Plus. We never see your card details.\nWe may disclose data only if the law requires it.';
 
   @override
   String get policyRetentionTitle => '5. Keeping and deleting your data';
@@ -1039,14 +1039,14 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get policyChoicesBody =>
-      'You can use Ovvas without an account, export your data as a PDF at any time, delete any habit and its history, sign out, or delete your account from Settings.';
+      'You can use Ovvash without an account, export your data as a PDF at any time, delete any habit and its history, sign out, or delete your account from Settings.';
 
   @override
   String get policyChildrenTitle => '7. Children';
 
   @override
   String get policyChildrenBody =>
-      'Ovvas is not directed at children under 13, and we do not knowingly collect personal information from them.';
+      'Ovvash is not directed at children under 13, and we do not knowingly collect personal information from them.';
 
   @override
   String get policyChangesTitle => '8. Changes to this policy';
@@ -1081,11 +1081,11 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get deleteAccountBody =>
-      'This permanently removes your habits, check-ins, settings and backup from this phone and the cloud.';
+      'This permanently removes your habits, check-ins, subscriptions, settings and backup from this phone and the cloud.';
 
   @override
   String versionLabel(String version) {
-    return 'Ovvas $version';
+    return 'Ovvash $version';
   }
 
   @override
@@ -1131,4 +1131,217 @@ class AppLocalizationsEn extends AppLocalizations {
   @override
   String get deleteAccountFailed =>
       'Couldn\'t delete your account. Check your connection and try again.';
+
+  @override
+  String get about => 'About';
+
+  @override
+  String get aboutAppName => 'App name';
+
+  @override
+  String get aboutVersion => 'App version';
+
+  @override
+  String get aboutDevelopedBy => 'Developed by';
+
+  @override
+  String get linkFailed => 'Couldn\'t open the link.';
+
+  @override
+  String get tabSubscriptions => 'Subs';
+
+  @override
+  String get subscriptionReminder => 'Subscription Reminder';
+
+  @override
+  String get subscriptionsSubtitle => 'Know when each subscription runs out.';
+
+  @override
+  String get addSubscription => 'Add subscription';
+
+  @override
+  String get editSubscription => 'Edit subscription';
+
+  @override
+  String get saveSubscription => 'Save subscription';
+
+  @override
+  String get deleteSubscription => 'Delete subscription';
+
+  @override
+  String deleteSubscriptionTitle(String name) {
+    return 'Delete $name?';
+  }
+
+  @override
+  String get deleteSubscriptionBody =>
+      'This removes the subscription and cancels its reminders.';
+
+  @override
+  String subscriptionAdded(String name) {
+    return '$name added';
+  }
+
+  @override
+  String get noSubscriptionsTitle => 'No subscriptions yet';
+
+  @override
+  String get noSubscriptionsBody =>
+      'Add one to see its expiry date and get reminders.';
+
+  @override
+  String get subscriptionName => 'Subscription name';
+
+  @override
+  String get subscriptionNameHint => 'e.g. ChatGPT Plus';
+
+  @override
+  String get subscriptionNameRequired => 'Enter the subscription name';
+
+  @override
+  String get purchaseDate => 'Purchase date';
+
+  @override
+  String get validity => 'Validity';
+
+  @override
+  String get validityRequired => 'Enter at least one year, month or day';
+
+  @override
+  String get yearsLabel => 'Years';
+
+  @override
+  String get monthsLabel => 'Months';
+
+  @override
+  String get daysLabel => 'Days';
+
+  @override
+  String validityYears(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count years',
+      one: '1 year',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String validityMonths(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count months',
+      one: '1 month',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String validityDays(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count days',
+      one: '1 day',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get expiryDate => 'Expiry date';
+
+  @override
+  String get expiryHint =>
+      'Valid until the end of this day. Reminders count back from then.';
+
+  @override
+  String get remainingTime => 'Remaining time';
+
+  @override
+  String daysLeft(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count Days Left',
+      one: '1 Day Left',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String hoursLeft(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count Hours Left',
+      one: '1 Hour Left',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get underHourLeft => 'Less than 1 Hour Left';
+
+  @override
+  String get statusActive => 'Active';
+
+  @override
+  String get statusExpired => 'Expired';
+
+  @override
+  String get remindSevenDays => '7 days before expiration';
+
+  @override
+  String get remindThreeDays => '3 days before expiration';
+
+  @override
+  String get remindOneDay => '1 day before expiration';
+
+  @override
+  String get remindOneHour => '1 hour before expiration';
+
+  @override
+  String get remindAtExpiry => 'At the time of expiration';
+
+  @override
+  String get notificationsOffTitle => 'Notifications are off';
+
+  @override
+  String get notificationsOffBody =>
+      'Turn them on to get your subscription reminders. You can still check your subscriptions here.';
+
+  @override
+  String get turnOnNotifications => 'Turn on';
+
+  @override
+  String get openSettings => 'Open settings';
+
+  @override
+  String subscriptionExpiresInDays(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: 'Expires in $count days',
+      one: 'Expires in 1 day',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get subscriptionExpiresInHour => 'Expires in 1 hour';
+
+  @override
+  String get subscriptionHasExpired => 'This subscription has expired';
+
+  @override
+  String get exactTimingTitle => 'Reminders may be late';
+
+  @override
+  String get exactTimingBody =>
+      'Android can delay them by up to an hour. Allow alarms and reminders to get them on time.';
+
+  @override
+  String get allow => 'Allow';
 }

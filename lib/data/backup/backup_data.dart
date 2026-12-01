@@ -38,7 +38,7 @@ class BackupData {
         ],
       };
 
-  /// Returns null when [json] is not an Ovvas backup this version can read.
+  /// Returns null when [json] is not an Ovvash backup this version can read.
   static BackupData? fromJson(Object? json) {
     if (json is! Map<String, dynamic>) return null;
     if (json['format'] != _format) return null;

@@ -101,7 +101,7 @@ abstract class AppLocalizations {
   /// No description provided for @appName.
   ///
   /// In en, this message translates to:
-  /// **'Ovvas'**
+  /// **'Ovvash'**
   String get appName;
 
   /// No description provided for @tabToday.
@@ -1583,7 +1583,7 @@ abstract class AppLocalizations {
   /// No description provided for @importNotOvvas.
   ///
   /// In en, this message translates to:
-  /// **'This PDF wasn\'t exported from Ovvas, so there\'s nothing to import.'**
+  /// **'This PDF wasn\'t exported from Ovvash, so there\'s nothing to import.'**
   String get importNotOvvas;
 
   /// No description provided for @importFailed.
@@ -1721,7 +1721,7 @@ abstract class AppLocalizations {
   /// No description provided for @plusTitle.
   ///
   /// In en, this message translates to:
-  /// **'Ovvas Plus'**
+  /// **'Ovvash Plus'**
   String get plusTitle;
 
   /// No description provided for @plusBody.
@@ -1757,7 +1757,7 @@ abstract class AppLocalizations {
   /// No description provided for @whatWeStoreIntro.
   ///
   /// In en, this message translates to:
-  /// **'Ovvas is built to keep your habits private. Here is everything the app keeps, and where.'**
+  /// **'Ovvash is built to keep your habits private. Here is everything the app keeps, and where.'**
   String get whatWeStoreIntro;
 
   /// No description provided for @storeOnPhoneTitle.
@@ -1769,7 +1769,7 @@ abstract class AppLocalizations {
   /// No description provided for @storeOnPhoneBody.
   ///
   /// In en, this message translates to:
-  /// **'Your habits, check-ins, notes, home screen widgets and settings, including the name you type in, are saved on this phone. The app works fully without an account or internet.'**
+  /// **'Your habits, check-ins, notes, home screen widgets, subscriptions and settings, including the name you type in, are saved on this phone. The app works fully without an account or internet.'**
   String get storeOnPhoneBody;
 
   /// No description provided for @storeCloudTitle.
@@ -1781,7 +1781,7 @@ abstract class AppLocalizations {
   /// No description provided for @storeCloudBody.
   ///
   /// In en, this message translates to:
-  /// **'When you sign in, your habits, check-ins, notes and widget layouts are backed up to our server so you can restore them on another phone. Your settings and your name stay on this phone.'**
+  /// **'When you sign in, your habits, check-ins, notes and widget layouts are backed up to our server so you can restore them on another phone. Your subscriptions, settings and name stay on this phone.'**
   String get storeCloudBody;
 
   /// No description provided for @storeAccountTitle.
@@ -1835,7 +1835,7 @@ abstract class AppLocalizations {
   /// No description provided for @privacyIntro.
   ///
   /// In en, this message translates to:
-  /// **'Ovvas is a habit tracker made to work without collecting your data. This policy explains what the app stores, why, and the choices you have.'**
+  /// **'Ovvash is a habit tracker made to work without collecting your data. This policy explains what the app stores, why, and the choices you have.'**
   String get privacyIntro;
 
   /// No description provided for @policyCollectTitle.
@@ -1847,7 +1847,7 @@ abstract class AppLocalizations {
   /// No description provided for @policyCollectBody.
   ///
   /// In en, this message translates to:
-  /// **'• Without an account: nothing leaves your phone. Habits, check-ins, notes, widgets and settings are stored only on your device.\n• With an account: your email address and basic Google profile (name and photo), plus the habits, check-ins, notes and widget layouts you create.\n• We do not collect location, contacts, photos, device identifiers, usage analytics or advertising data.'**
+  /// **'• Without an account: nothing leaves your phone. Habits, check-ins, notes, widgets, subscriptions and settings are stored only on your device.\n• Subscriptions (name, purchase date, validity and reminders) always stay on your device, even with an account.\n• With an account: your email address and basic Google profile (name and photo), plus the habits, check-ins, notes and widget layouts you create.\n• We do not collect location, contacts, photos, device identifiers, usage analytics or advertising data.'**
   String get policyCollectBody;
 
   /// No description provided for @policyUseTitle.
@@ -1883,7 +1883,7 @@ abstract class AppLocalizations {
   /// No description provided for @policySharingBody.
   ///
   /// In en, this message translates to:
-  /// **'We never sell, rent or trade your data. We only rely on these services to run the app:\n• Supabase: account sign-in and backup storage.\n• Google: sign-in with your Google account.\n• Google Play or the App Store: payments for Ovvas Plus. We never see your card details.\nWe may disclose data only if the law requires it.'**
+  /// **'We never sell, rent or trade your data. We only rely on these services to run the app:\n• Supabase: account sign-in and backup storage.\n• Google: sign-in with your Google account.\n• Google Play or the App Store: payments for Ovvash Plus. We never see your card details.\nWe may disclose data only if the law requires it.'**
   String get policySharingBody;
 
   /// No description provided for @policyRetentionTitle.
@@ -1907,7 +1907,7 @@ abstract class AppLocalizations {
   /// No description provided for @policyChoicesBody.
   ///
   /// In en, this message translates to:
-  /// **'You can use Ovvas without an account, export your data as a PDF at any time, delete any habit and its history, sign out, or delete your account from Settings.'**
+  /// **'You can use Ovvash without an account, export your data as a PDF at any time, delete any habit and its history, sign out, or delete your account from Settings.'**
   String get policyChoicesBody;
 
   /// No description provided for @policyChildrenTitle.
@@ -1919,7 +1919,7 @@ abstract class AppLocalizations {
   /// No description provided for @policyChildrenBody.
   ///
   /// In en, this message translates to:
-  /// **'Ovvas is not directed at children under 13, and we do not knowingly collect personal information from them.'**
+  /// **'Ovvash is not directed at children under 13, and we do not knowingly collect personal information from them.'**
   String get policyChildrenBody;
 
   /// No description provided for @policyChangesTitle.
@@ -1979,13 +1979,13 @@ abstract class AppLocalizations {
   /// No description provided for @deleteAccountBody.
   ///
   /// In en, this message translates to:
-  /// **'This permanently removes your habits, check-ins, settings and backup from this phone and the cloud.'**
+  /// **'This permanently removes your habits, check-ins, subscriptions, settings and backup from this phone and the cloud.'**
   String get deleteAccountBody;
 
   /// No description provided for @versionLabel.
   ///
   /// In en, this message translates to:
-  /// **'Ovvas {version}'**
+  /// **'Ovvash {version}'**
   String versionLabel(String version);
 
   /// No description provided for @noAdsPromise.
@@ -2065,6 +2065,318 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Couldn\'t delete your account. Check your connection and try again.'**
   String get deleteAccountFailed;
+
+  /// No description provided for @about.
+  ///
+  /// In en, this message translates to:
+  /// **'About'**
+  String get about;
+
+  /// No description provided for @aboutAppName.
+  ///
+  /// In en, this message translates to:
+  /// **'App name'**
+  String get aboutAppName;
+
+  /// No description provided for @aboutVersion.
+  ///
+  /// In en, this message translates to:
+  /// **'App version'**
+  String get aboutVersion;
+
+  /// No description provided for @aboutDevelopedBy.
+  ///
+  /// In en, this message translates to:
+  /// **'Developed by'**
+  String get aboutDevelopedBy;
+
+  /// No description provided for @linkFailed.
+  ///
+  /// In en, this message translates to:
+  /// **'Couldn\'t open the link.'**
+  String get linkFailed;
+
+  /// No description provided for @tabSubscriptions.
+  ///
+  /// In en, this message translates to:
+  /// **'Subs'**
+  String get tabSubscriptions;
+
+  /// No description provided for @subscriptionReminder.
+  ///
+  /// In en, this message translates to:
+  /// **'Subscription Reminder'**
+  String get subscriptionReminder;
+
+  /// No description provided for @subscriptionsSubtitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Know when each subscription runs out.'**
+  String get subscriptionsSubtitle;
+
+  /// No description provided for @addSubscription.
+  ///
+  /// In en, this message translates to:
+  /// **'Add subscription'**
+  String get addSubscription;
+
+  /// No description provided for @editSubscription.
+  ///
+  /// In en, this message translates to:
+  /// **'Edit subscription'**
+  String get editSubscription;
+
+  /// No description provided for @saveSubscription.
+  ///
+  /// In en, this message translates to:
+  /// **'Save subscription'**
+  String get saveSubscription;
+
+  /// No description provided for @deleteSubscription.
+  ///
+  /// In en, this message translates to:
+  /// **'Delete subscription'**
+  String get deleteSubscription;
+
+  /// No description provided for @deleteSubscriptionTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Delete {name}?'**
+  String deleteSubscriptionTitle(String name);
+
+  /// No description provided for @deleteSubscriptionBody.
+  ///
+  /// In en, this message translates to:
+  /// **'This removes the subscription and cancels its reminders.'**
+  String get deleteSubscriptionBody;
+
+  /// No description provided for @subscriptionAdded.
+  ///
+  /// In en, this message translates to:
+  /// **'{name} added'**
+  String subscriptionAdded(String name);
+
+  /// No description provided for @noSubscriptionsTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'No subscriptions yet'**
+  String get noSubscriptionsTitle;
+
+  /// No description provided for @noSubscriptionsBody.
+  ///
+  /// In en, this message translates to:
+  /// **'Add one to see its expiry date and get reminders.'**
+  String get noSubscriptionsBody;
+
+  /// No description provided for @subscriptionName.
+  ///
+  /// In en, this message translates to:
+  /// **'Subscription name'**
+  String get subscriptionName;
+
+  /// No description provided for @subscriptionNameHint.
+  ///
+  /// In en, this message translates to:
+  /// **'e.g. ChatGPT Plus'**
+  String get subscriptionNameHint;
+
+  /// No description provided for @subscriptionNameRequired.
+  ///
+  /// In en, this message translates to:
+  /// **'Enter the subscription name'**
+  String get subscriptionNameRequired;
+
+  /// No description provided for @purchaseDate.
+  ///
+  /// In en, this message translates to:
+  /// **'Purchase date'**
+  String get purchaseDate;
+
+  /// No description provided for @validity.
+  ///
+  /// In en, this message translates to:
+  /// **'Validity'**
+  String get validity;
+
+  /// No description provided for @validityRequired.
+  ///
+  /// In en, this message translates to:
+  /// **'Enter at least one year, month or day'**
+  String get validityRequired;
+
+  /// No description provided for @yearsLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Years'**
+  String get yearsLabel;
+
+  /// No description provided for @monthsLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Months'**
+  String get monthsLabel;
+
+  /// No description provided for @daysLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Days'**
+  String get daysLabel;
+
+  /// No description provided for @validityYears.
+  ///
+  /// In en, this message translates to:
+  /// **'{count, plural, =1{1 year} other{{count} years}}'**
+  String validityYears(int count);
+
+  /// No description provided for @validityMonths.
+  ///
+  /// In en, this message translates to:
+  /// **'{count, plural, =1{1 month} other{{count} months}}'**
+  String validityMonths(int count);
+
+  /// No description provided for @validityDays.
+  ///
+  /// In en, this message translates to:
+  /// **'{count, plural, =1{1 day} other{{count} days}}'**
+  String validityDays(int count);
+
+  /// No description provided for @expiryDate.
+  ///
+  /// In en, this message translates to:
+  /// **'Expiry date'**
+  String get expiryDate;
+
+  /// No description provided for @expiryHint.
+  ///
+  /// In en, this message translates to:
+  /// **'Valid until the end of this day. Reminders count back from then.'**
+  String get expiryHint;
+
+  /// No description provided for @remainingTime.
+  ///
+  /// In en, this message translates to:
+  /// **'Remaining time'**
+  String get remainingTime;
+
+  /// No description provided for @daysLeft.
+  ///
+  /// In en, this message translates to:
+  /// **'{count, plural, =1{1 Day Left} other{{count} Days Left}}'**
+  String daysLeft(int count);
+
+  /// No description provided for @hoursLeft.
+  ///
+  /// In en, this message translates to:
+  /// **'{count, plural, =1{1 Hour Left} other{{count} Hours Left}}'**
+  String hoursLeft(int count);
+
+  /// No description provided for @underHourLeft.
+  ///
+  /// In en, this message translates to:
+  /// **'Less than 1 Hour Left'**
+  String get underHourLeft;
+
+  /// No description provided for @statusActive.
+  ///
+  /// In en, this message translates to:
+  /// **'Active'**
+  String get statusActive;
+
+  /// No description provided for @statusExpired.
+  ///
+  /// In en, this message translates to:
+  /// **'Expired'**
+  String get statusExpired;
+
+  /// No description provided for @remindSevenDays.
+  ///
+  /// In en, this message translates to:
+  /// **'7 days before expiration'**
+  String get remindSevenDays;
+
+  /// No description provided for @remindThreeDays.
+  ///
+  /// In en, this message translates to:
+  /// **'3 days before expiration'**
+  String get remindThreeDays;
+
+  /// No description provided for @remindOneDay.
+  ///
+  /// In en, this message translates to:
+  /// **'1 day before expiration'**
+  String get remindOneDay;
+
+  /// No description provided for @remindOneHour.
+  ///
+  /// In en, this message translates to:
+  /// **'1 hour before expiration'**
+  String get remindOneHour;
+
+  /// No description provided for @remindAtExpiry.
+  ///
+  /// In en, this message translates to:
+  /// **'At the time of expiration'**
+  String get remindAtExpiry;
+
+  /// No description provided for @notificationsOffTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Notifications are off'**
+  String get notificationsOffTitle;
+
+  /// No description provided for @notificationsOffBody.
+  ///
+  /// In en, this message translates to:
+  /// **'Turn them on to get your subscription reminders. You can still check your subscriptions here.'**
+  String get notificationsOffBody;
+
+  /// No description provided for @turnOnNotifications.
+  ///
+  /// In en, this message translates to:
+  /// **'Turn on'**
+  String get turnOnNotifications;
+
+  /// No description provided for @openSettings.
+  ///
+  /// In en, this message translates to:
+  /// **'Open settings'**
+  String get openSettings;
+
+  /// No description provided for @subscriptionExpiresInDays.
+  ///
+  /// In en, this message translates to:
+  /// **'{count, plural, =1{Expires in 1 day} other{Expires in {count} days}}'**
+  String subscriptionExpiresInDays(int count);
+
+  /// No description provided for @subscriptionExpiresInHour.
+  ///
+  /// In en, this message translates to:
+  /// **'Expires in 1 hour'**
+  String get subscriptionExpiresInHour;
+
+  /// No description provided for @subscriptionHasExpired.
+  ///
+  /// In en, this message translates to:
+  /// **'This subscription has expired'**
+  String get subscriptionHasExpired;
+
+  /// No description provided for @exactTimingTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Reminders may be late'**
+  String get exactTimingTitle;
+
+  /// No description provided for @exactTimingBody.
+  ///
+  /// In en, this message translates to:
+  /// **'Android can delay them by up to an hour. Allow alarms and reminders to get them on time.'**
+  String get exactTimingBody;
+
+  /// No description provided for @allow.
+  ///
+  /// In en, this message translates to:
+  /// **'Allow'**
+  String get allow;
 }
 
 class _AppLocalizationsDelegate

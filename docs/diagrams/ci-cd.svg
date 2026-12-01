@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg viewBox="0 0 960 600" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="ovvas-ci-cd-title ovvas-ci-cd-desc" id="ci-cd-root">
-        <title id="ovvas-ci-cd-title">Ovvas CI/CD pipeline</title>
-        <desc id="ovvas-ci-cd-desc">GitHub Actions pipeline for Ovvas: every pull request, push to main, v* tag and manual run runs analyze and test; everything except pull requests then builds a release APK, and tags publish it as a GitHub Release.</desc>
+        <title id="ovvas-ci-cd-title">Ovvash CI/CD pipeline</title>
+        <desc id="ovvas-ci-cd-desc">GitHub Actions pipeline for Ovvash: every pull request, push to main, v* tag and manual run runs analyze and test; everything except pull requests then builds a release APK, and tags publish it as a GitHub Release.</desc>
         <defs>
       <style>@import url('https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&amp;family=Geist:wght@400;500;600&amp;family=Geist+Mono:wght@400;500;600&amp;family=Noto+Serif:ital@0;1&amp;family=Noto+Sans+KR:wght@400;500;600&amp;family=Noto+Serif+KR:wght@400&amp;family=Noto+Sans+TC:wght@400;500;600&amp;family=Noto+Serif+TC:wght@400&amp;display=swap');
       #ci-cd-root { --color-paper:   #f5f6f2;

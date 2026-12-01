@@ -3,6 +3,7 @@ import 'package:flutter/material.dart';
 import '../core/theme/app_colors.dart';
 import '../core/theme/app_theme.dart';
 import '../data/habit_store.dart';
+import '../data/notifications/reminder_notifications.dart';
 import '../data/settings_controller.dart';
 import '../l10n/app_localizations.dart';
 import '../ui/home_shell.dart';
@@ -25,16 +26,34 @@ class _OvvasAppState extends State<OvvasApp> {
 
   void _syncWeekStart() => widget.store.firstWeekday = widget.settings.firstWeekday;
 
+  late final AppLifecycleListener _lifecycle;
+
+  /// Keeps scheduled notifications in step with subscriptions and language.
+  void _syncReminders() => widget.store.notifications.sync(
+    subscriptionReminders(widget.store.subscriptions, lookupAppLocalizations(widget.settings.locale)),
+  );
+
+  /// The time zone or notification permission may have changed meanwhile.
+  void _onResume() {
+    _syncReminders();
+    widget.store.notifications.refresh();
+  }
+
   @override
   void initState() {
     super.initState();
     _syncWeekStart();
     widget.settings.addListener(_syncWeekStart);
+    _syncReminders();
+    _changes.addListener(_syncReminders);
+    _lifecycle = AppLifecycleListener(onResume: _onResume);
   }
 
   @override
   void dispose() {
     widget.settings.removeListener(_syncWeekStart);
+    _changes.removeListener(_syncReminders);
+    _lifecycle.dispose();
     super.dispose();
   }
 

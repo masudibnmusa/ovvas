@@ -1,11 +1,11 @@
 {
-    "name": "Ovvas",
-    "short_name": "Ovvas",
+    "name": "Ovvash",
+    "short_name": "Ovvash",
     "start_url": ".",
     "display": "standalone",
     "background_color": "#FEFDF5",
     "theme_color": "#0B4D3A",
-    "description": "Ovvas: a calm, ad-free habit tracker.",
+    "description": "Ovvash: a calm, ad-free habit tracker.",
     "orientation": "portrait-primary",
     "prefer_related_applications": false,
     "icons": [

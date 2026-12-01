@@ -23,7 +23,7 @@ Future<void> exportPdf(BuildContext context) async {
     );
     final bytes = await buildPdfReport(store.exportBackup(userName: userName), fonts, today: store.today);
     final saved = await FilePicker.saveFile(
-      fileName: 'ovvas-report-${dayKey(store.today)}.pdf',
+      fileName: 'ovvash-report-${dayKey(store.today)}.pdf',
       bytes: bytes,
       mimeType: 'application/pdf',
       dialogTitle: l.exportData,
@@ -35,7 +35,7 @@ Future<void> exportPdf(BuildContext context) async {
   }
 }
 
-/// Lets the user pick a PDF exported by Ovvas and merges its data in.
+/// Lets the user pick a PDF exported by Ovvash and merges its data in.
 Future<void> importPdf(BuildContext context) async {
   final store = context.store;
   final l = context.l10n;

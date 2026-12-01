@@ -75,6 +75,25 @@ class WidgetConfigs extends Table {
   Set<Column> get primaryKey => {id};
 }
 
+/// Kept on this phone only, like settings, so it has no sync columns.
+@DataClassName('SubscriptionRow')
+class Subscriptions extends Table {
+  TextColumn get id => text()();
+  TextColumn get name => text()();
+
+  /// "yyyy-mm-dd".
+  TextColumn get purchaseDate => text()();
+  IntColumn get years => integer()();
+  IntColumn get months => integer()();
+  IntColumn get days => integer()();
+
+  /// Comma-separated reminder names, e.g. "sevenDays,oneHour".
+  TextColumn get reminders => text()();
+
+  @override
+  Set<Column> get primaryKey => {id};
+}
+
 /// Small values: app settings and sync bookmarks.
 @DataClassName('KeyValueRow')
 class KeyValues extends Table {
@@ -85,7 +104,7 @@ class KeyValues extends Table {
   Set<Column> get primaryKey => {key};
 }
 
-@DriftDatabase(tables: [Habits, Entries, WidgetConfigs, KeyValues])
+@DriftDatabase(tables: [Habits, Entries, WidgetConfigs, Subscriptions, KeyValues])
 class AppDatabase extends _$AppDatabase {
   AppDatabase(super.e);
 
@@ -93,7 +112,14 @@ class AppDatabase extends _$AppDatabase {
   factory AppDatabase.onDevice() => AppDatabase(driftDatabase(name: 'ovvas'));
 
   @override
-  int get schemaVersion => 1;
+  int get schemaVersion => 2;
+
+  @override
+  MigrationStrategy get migration => MigrationStrategy(
+        onUpgrade: (m, from, to) async {
+          if (from < 2) await m.createTable(subscriptions);
+        },
+      );
 
   // ---- Key-value ----
 
@@ -126,13 +152,16 @@ class AppDatabase extends _$AppDatabase {
       (await (select(entries)..where((t) => t.dirty)..limit(1)).get()).isNotEmpty ||
       (await (select(widgetConfigs)..where((t) => t.dirty)..limit(1)).get()).isNotEmpty;
 
-  /// Removes all habits, check-ins and widgets, and with [settings] also
-  /// settings and sync bookmarks.
+  /// Removes all habits, check-ins and widgets, and with [settings] also what
+  /// is never backed up (settings and subscriptions) and sync bookmarks.
   Future<void> wipeAll({bool settings = true}) => transaction(() async {
         await delete(habits).go();
         await delete(entries).go();
         await delete(widgetConfigs).go();
-        if (settings) await delete(keyValues).go();
+        if (settings) {
+          await delete(subscriptions).go();
+          await delete(keyValues).go();
+        }
       });
 
   Future<bool> get isEmpty async {
